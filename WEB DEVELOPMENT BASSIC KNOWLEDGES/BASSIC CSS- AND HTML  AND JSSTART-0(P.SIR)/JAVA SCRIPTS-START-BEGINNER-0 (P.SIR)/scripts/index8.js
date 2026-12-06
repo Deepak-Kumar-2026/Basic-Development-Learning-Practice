@@ -1,0 +1,1 @@
+console.log('i am cooming from bihar index8.js');
